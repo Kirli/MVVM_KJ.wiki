@@ -16,6 +16,10 @@ https://developers.themoviedb.org/3/movies/get-movie-videos
 
 GET /movie/{movie_id}/videos
 
+Documentation on web app screen sizes:
+
+https://developer.android.com/guide/webapps/targeting.html
+
 ## Reviews Section
 Reviews section displays the first page of reviews inside a recycler view.
 
