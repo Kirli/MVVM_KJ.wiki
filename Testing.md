@@ -1,7 +1,7 @@
 # Testing
 Currently testing consists mainly of the API calls.
 
-# TODO
+## TODO
 1. Add test cases for error responses from the TMDB API.
 
 2. Implement a mock class in order to perform API tests on local machine instead of phone.
